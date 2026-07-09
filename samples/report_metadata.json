@@ -1,0 +1,29 @@
+{
+  "report_name": "Investment Performance Summary",
+  "source": {
+    "type": "sqlite",
+    "table": "InvestmentPerformanceSummary"
+  },
+  "columns": [
+    {
+      "source": "InvestmentName",
+      "target": "investment_name",
+      "required": true
+    },
+    {
+      "source": "PaidInCapital",
+      "target": "paid_in_capital",
+      "required": true
+    },
+    {
+      "source": "Distribution",
+      "target": "distribution",
+      "required": false
+    },
+    {
+      "source": "Valuation",
+      "target": "valuation",
+      "required": false
+    }
+  ]
+}
